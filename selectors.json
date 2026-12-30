@@ -1,0 +1,302 @@
+{
+  "version": "1.1.0",
+  "description": "Selettori e pattern UI isolati per Facebook Comet (IT/EN). Aggiorna questo file se Facebook modifica la struttura HTML o le etichette.",
+  "urls": {
+    "home": "https://www.facebook.com/",
+    "profile": "https://www.facebook.com/me",
+    "activity_log": "https://www.facebook.com/me/allactivity",
+    "activity_log_posts": "https://www.facebook.com/me/allactivity"
+  },
+  "session": {
+    "logged_out_url_patterns": [
+      "/login",
+      "/login.php",
+      "/recover/",
+      "/r.php"
+    ],
+    "checkpoint_url_patterns": [
+      "/checkpoint/",
+      "/two_step_verification/",
+      "/two_factor/",
+      "/security/",
+      "/suspended/",
+      "/disabled/"
+    ],
+    "login_form_selectors": [
+      "input#email",
+      "input[name='email']",
+      "input#pass",
+      "input[name='pass']",
+      "form[action*='login']",
+      "button[name='login']"
+    ],
+    "logged_in_selectors": [
+      "[role='navigation'][aria-label*='Facebook']",
+      "[role='navigation'][aria-label*='Principale']",
+      "[aria-label='Il tuo profilo']",
+      "[aria-label='Your profile']",
+      "[aria-label='Menu']",
+      "[aria-label='Messenger']",
+      "[aria-label='Notifiche']",
+      "[aria-label='Notifications']",
+      "a[href*='/me/']",
+      "input[type='search'][aria-label*='Cerca su Facebook']",
+      "input[type='search'][aria-label*='Search Facebook']"
+    ],
+    "checkpoint_text_patterns": [
+      "autenticazione a due fattori",
+      "two-factor authentication",
+      "inserisci il codice",
+      "enter the code",
+      "conferma la tua identità",
+      "confirm your identity",
+      "account bloccato",
+      "account locked",
+      "account sospeso",
+      "account suspended",
+      "controllo di sicurezza",
+      "security check",
+      "verifica la tua identità",
+      "verify it's you",
+      "abbiamo rilevato attività insolite",
+      "unusual activity",
+      "checkpoint"
+    ]
+  },
+  "safety": {
+    "captcha_selectors": [
+      "iframe[src*='recaptcha']",
+      "iframe[src*='hcaptcha']",
+      "iframe[src*='captcha']",
+      "#captcha_dialog",
+      "[data-testid*='captcha']"
+    ],
+    "captcha_text_patterns": [
+      "non sono un robot",
+      "i'm not a robot",
+      "verifica di sicurezza",
+      "security check",
+      "inserisci il testo dell'immagine",
+      "enter the text",
+      "completing the captcha",
+      "completa il captcha",
+      "captcha"
+    ],
+    "rate_limit_text_patterns": [
+      "non puoi usare questa funzione",
+      "you can't use this feature right now",
+      "vai troppo veloce",
+      "you're going too fast",
+      "stai procedendo troppo velocemente",
+      "limite temporaneo",
+      "temporarily blocked",
+      "temporaneamente bloccato",
+      "riprova più tardi",
+      "please try again later",
+      "azione bloccata",
+      "action blocked"
+    ],
+    "security_modal_selectors": [
+      "[role='dialog'] input[type='password']",
+      "[role='dialog'] input[name='approvals_code']"
+    ],
+    "security_modal_text_patterns": [
+      "reinserisci la password",
+      "re-enter your password",
+      "conferma di essere tu",
+      "confirm it's you",
+      "attività sospetta",
+      "suspicious activity"
+    ]
+  },
+  "feed": {
+    "post_container_selectors": [
+      "div[aria-posinset]",
+      "div[data-pagelet^='ProfileTimeline'] div[role='feed'] > div",
+      "div[role='feed'] > div",
+      "div[data-pagelet^='FeedUnit_']",
+      "div[data-pagelet^='ProfileTimeline'] div[role='article']",
+      "div[role='main'] div[role='article']",
+      "div[role='article']"
+    ],
+    "activity_item_selectors": [
+      "div[role='main'] div[aria-posinset]",
+      "div[role='main'] div[role='article']",
+      "div[role='main'] div[role='listitem']",
+      "div[role='main'] a[href*='/posts/']",
+      "div[role='main'] div[data-visualcompletion='ignore-dynamic']"
+    ],
+    "activity_log_navigation_texts": [
+      "La tua attività su Facebook",
+      "Your activity across Facebook",
+      "I tuoi post",
+      "Gestisci post",
+      "Post",
+      "Your posts",
+      "Manage posts",
+      "Posts"
+    ],
+    "comment_aria_patterns": [
+      "commento di",
+      "comment by",
+      "risposta di",
+      "reply by",
+      "commento",
+      "comment"
+    ],
+    "comment_menu_aria_patterns": [
+      "modifica o elimina questo commento",
+      "edit or delete this comment",
+      "nascondi o segnala questo commento",
+      "hide or report this comment",
+      "azioni per questo commento",
+      "actions for this comment"
+    ],
+    "timestamp_selectors": [
+      "a[aria-label] span",
+      "abbr[title]",
+      "span[id] a[role='link']",
+      "a[href*='/posts/']",
+      "a[href*='permalink.php']",
+      "a[href*='/story.php']",
+      "a[href*='story_fbid=']"
+    ],
+    "permalink_selectors": [
+      "a[href*='/posts/']",
+      "a[href*='permalink.php']",
+      "a[href*='story_fbid=']",
+      "a[href*='/videos/']",
+      "a[href*='/reel/']",
+      "a[href*='/photo']"
+    ],
+    "text_content_selectors": [
+      "div[data-ad-preview='message']",
+      "div[data-ad-comet-preview='message']",
+      "div[dir='auto']",
+      "span[dir='auto']"
+    ],
+    "action_menu_button_selectors": [
+      "div[aria-haspopup='menu'][aria-label*='Azioni per questo post']",
+      "div[aria-haspopup='menu'][aria-label*='Actions for this post']",
+      "div[aria-haspopup='menu'][aria-label*='Altre opzioni']",
+      "div[aria-haspopup='menu'][aria-label*='More options']",
+      "button[aria-haspopup='menu'][aria-label*='Azioni']",
+      "button[aria-haspopup='menu'][aria-label*='Actions']",
+      "div[role='button'][aria-haspopup='menu'][aria-label*='Azioni']",
+      "div[role='button'][aria-haspopup='menu'][aria-label*='Actions']",
+      "div[role='button'][aria-haspopup='menu'][aria-label*='Opzioni']",
+      "div[role='button'][aria-haspopup='menu'][aria-label*='Options']",
+      "div[role='button'][aria-haspopup='menu']",
+      "button[aria-haspopup='menu']"
+    ]
+  },
+  "actions": {
+    "trash_menu_texts": [
+      "Sposta nel cestino",
+      "Move to trash",
+      "Sposta nel cestino (30 giorni)"
+    ],
+    "delete_menu_texts": [
+      "Elimina post",
+      "Delete post",
+      "Elimina",
+      "Delete",
+      "Rimuovi dal diario",
+      "Remove from timeline"
+    ],
+    "confirm_dialog_selectors": [
+      "div[role='dialog']"
+    ],
+    "confirm_button_texts": [
+      "Sposta",
+      "Move",
+      "Elimina",
+      "Delete",
+      "Conferma",
+      "Confirm"
+    ],
+    "cancel_button_texts": [
+      "Annulla",
+      "Cancel",
+      "Chiudi",
+      "Close"
+    ]
+  },
+  "classification": {
+    "shared_text_patterns": [
+      "ha condiviso un post",
+      "ha condiviso un link",
+      "ha condiviso un video",
+      "ha condiviso una foto",
+      "ha condiviso un ricordo",
+      "ha condiviso un reel",
+      "ha condiviso una pagina",
+      "ha condiviso un evento",
+      "ha condiviso l'album",
+      "ha condiviso il post",
+      "ha condiviso la foto",
+      "ha condiviso il video",
+      "ha condiviso un ",
+      "ha condiviso una ",
+      "ha condiviso il ",
+      "ha condiviso la ",
+      "hai condiviso un post",
+      "hai condiviso un link",
+      "hai condiviso un video",
+      "hai condiviso una foto",
+      "hai condiviso un ricordo",
+      "hai condiviso un reel",
+      "hai condiviso il post",
+      "hai condiviso la foto",
+      "hai condiviso il video",
+      "hai condiviso un ",
+      "hai condiviso una ",
+      "hai condiviso il ",
+      "hai condiviso la ",
+      "shared a post",
+      "shared a link",
+      "shared a video",
+      "shared a photo",
+      "shared a memory",
+      "shared a reel",
+      "shared a page",
+      "shared an event",
+      "shared an album",
+      "you shared a ",
+      "you shared an ",
+      "you shared "
+    ],
+    "own_post_text_patterns": [
+      "ha aggiornato la sua immagine del profilo",
+      "ha aggiornato la sua foto di copertina",
+      "hai aggiornato la tua immagine del profilo",
+      "hai aggiornato la tua foto di copertina",
+      "updated their profile picture",
+      "updated their cover photo",
+      "updated your profile picture",
+      "updated your cover photo",
+      "ha pubblicato una foto",
+      "ha pubblicato un video",
+      "ha pubblicato un post",
+      "hai pubblicato",
+      "si sente",
+      "is feeling"
+    ],
+    "header_share_regexes": [
+      "\\bha condiviso\\b",
+      "\\bhai condiviso\\b",
+      "\\bshared (?:a|an|the|this|someone's)\\b",
+      "\\byou shared\\b",
+      "\\bpost condiviso\\b",
+      "\\bshared post\\b"
+    ],
+    "ghost_status_patterns": [
+      "ha aggiornato il suo stato",
+      "hai aggiornato il tuo stato",
+      "updated their status",
+      "updated his status",
+      "updated her status",
+      "updated your status"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+"""Pacchetto core di SocialFootprintCleaner."""
